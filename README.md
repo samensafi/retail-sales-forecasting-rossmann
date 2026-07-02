@@ -1,18 +1,26 @@
 # Retail Sales Forecasting (Rossmann)
 
-Data science major research project forecasting daily sales for Rossmann
-drug stores using historical sales, store, and promotion data.
+Forecasting daily store sales on the Rossmann data with four models: Seasonal Naive, Ridge, LightGBM and TFT.
 
-## Project structure
+## Notebooks (run in this order)
 
-- `notebooks/` exploratory data analysis
-- `src/` reusable Python code (preprocessing, features, models, evaluation)
-- `data/` raw and processed data (not tracked in git)
-- `models/` saved model artifacts (not tracked in git)
-- `reports/figures/` generated figures
-- `results/` metrics and model comparison tables
+1. notebooks/eda.ipynb
+2. notebooks/modeling.ipynb
+3. notebooks/results.ipynb
+
+modeling.ipynb uses src/tft_forecast.py for the TFT model.
+
+## Folders
+
+- data/ raw and processed data (not tracked)
+- src/ python code
+- models/ saved models (not tracked)
+- reports/figures/ figures
+- results/ metrics and tables
 
 ## Setup
+
+Python 3.11.
 
 ```bash
 python -m venv .venv
@@ -22,5 +30,4 @@ pip install -r requirements.txt
 
 ## Data
 
-The Rossmann dataset is not included in this repo. Download the files and
-place them in `data/raw/`.
+Not included. Get train.csv and store.csv from the Kaggle Rossmann Store Sales competition and put them in data/raw/.
